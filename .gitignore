@@ -1,0 +1,5 @@
+.venv/
+wyniki/
+__pycache__/
+runs/
+dane_monety/
